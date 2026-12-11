@@ -14,7 +14,7 @@ I enjoy turning ideas and business requirements into complete software products 
 
 ### Languages
 
-`JavaScript` `TypeScript` `Go` `Python` `Dart` `Solidity` `Rust`
+`JavaScript` `TypeScript` `Go` `Python`
 
 ### Frontend
 
@@ -34,17 +34,11 @@ I enjoy turning ideas and business requirements into complete software products 
 
 ### Blockchain & Web3
 
-`Ethereum` `Solana` `Solidity` `Ethers.js` `Web3.js` `Hardhat` `Foundry` `Anchor`
+`Ethereum` `Solana` `Solidity`
 
 ### DevOps & Infrastructure
 
-`Docker` `Linux` `Git` `GitHub` `CI/CD` `Vercel` `AWS`
-
-### Development Tools
-
-`VS Code` `Postman` `Figma` `GitHub Actions`
-
----
+`Docker` `Linux` `Git` `GitHub` `CI/CD`
 
 ## What I Build
 
@@ -58,8 +52,6 @@ I enjoy turning ideas and business requirements into complete software products 
 - Blockchain and Web3 applications
 - Internal business tools
 - Production-ready software systems
-
----
 
 ## Engineering Interests
 
